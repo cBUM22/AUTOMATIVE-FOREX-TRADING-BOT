@@ -6,7 +6,7 @@ VDT (Volume Delta Trigger)
 
 VDT is a TradingView Pine Script indicator that combines lower-timeframe volume delta analysis with price action triggers to identify potential trend reversals and breakout entries.
 
-🔍 Overview
+Overview
 
 This indicator analyzes the difference between buying and selling volume (volume delta) using lower timeframe data, then aligns it with price behavior (high/low or close-based triggers) to generate directional signals. It also incorporates a dynamic trailing stop system and highlights consolidation zones using Bollinger Band volatility.
 
